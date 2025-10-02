@@ -1,4 +1,4 @@
-On October 2, 2025, I removed a sensitive commit from this repository.
+### On October 2, 2025, I removed a sensitive commit from this repository.
 
 Why:
 - The commit contained information that shouldn’t be public (e.g., partial AWS credentials in the workflow file).
@@ -19,7 +19,7 @@ Result:
 
 
 
-## Step 1: Commands I used
+### Step 1: Commands I used
 
 -git checkout main
 -git fetch origin
