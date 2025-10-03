@@ -142,6 +142,8 @@ def get_compliance_grade(self, score):
 
 Creates an HTML visualization demonstrating security transformation achieved through remediation efforts.
 
+**Important:** This script generates a **static HTML template** with hardcoded metrics. The values must be manually updated to reflect actual scan results from your environment.
+
 **Visual elements:**
 ```python
 html = """
