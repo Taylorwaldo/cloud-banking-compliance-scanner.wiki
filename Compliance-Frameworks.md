@@ -2,6 +2,12 @@
 
 This scanner evaluates AWS environments against banking and financial industry regulations.
 
+> [!TIP]
+> **To see available frameworks:**
+> ```bash
+> prowler aws --list-compliance
+> ```
+
 ## Supported Frameworks
 
 ### FFIEC (Federal Financial Institutions Examination Council)
